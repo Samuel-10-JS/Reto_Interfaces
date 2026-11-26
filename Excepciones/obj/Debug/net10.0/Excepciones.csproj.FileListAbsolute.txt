@@ -1,0 +1,15 @@
+C:\Users\samue\Documents\CSharp\Reto_Interfaces\Excepciones\bin\Debug\net10.0\Excepciones.exe
+C:\Users\samue\Documents\CSharp\Reto_Interfaces\Excepciones\bin\Debug\net10.0\Excepciones.deps.json
+C:\Users\samue\Documents\CSharp\Reto_Interfaces\Excepciones\bin\Debug\net10.0\Excepciones.runtimeconfig.json
+C:\Users\samue\Documents\CSharp\Reto_Interfaces\Excepciones\bin\Debug\net10.0\Excepciones.dll
+C:\Users\samue\Documents\CSharp\Reto_Interfaces\Excepciones\bin\Debug\net10.0\Excepciones.pdb
+C:\Users\samue\Documents\CSharp\Reto_Interfaces\Excepciones\obj\Debug\net10.0\Excepciones.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\samue\Documents\CSharp\Reto_Interfaces\Excepciones\obj\Debug\net10.0\Excepciones.AssemblyInfoInputs.cache
+C:\Users\samue\Documents\CSharp\Reto_Interfaces\Excepciones\obj\Debug\net10.0\Excepciones.AssemblyInfo.cs
+C:\Users\samue\Documents\CSharp\Reto_Interfaces\Excepciones\obj\Debug\net10.0\Excepciones.csproj.CoreCompileInputs.cache
+C:\Users\samue\Documents\CSharp\Reto_Interfaces\Excepciones\obj\Debug\net10.0\Excepciones.sourcelink.json
+C:\Users\samue\Documents\CSharp\Reto_Interfaces\Excepciones\obj\Debug\net10.0\Excepciones.dll
+C:\Users\samue\Documents\CSharp\Reto_Interfaces\Excepciones\obj\Debug\net10.0\refint\Excepciones.dll
+C:\Users\samue\Documents\CSharp\Reto_Interfaces\Excepciones\obj\Debug\net10.0\Excepciones.pdb
+C:\Users\samue\Documents\CSharp\Reto_Interfaces\Excepciones\obj\Debug\net10.0\Excepciones.genruntimeconfig.cache
+C:\Users\samue\Documents\CSharp\Reto_Interfaces\Excepciones\obj\Debug\net10.0\ref\Excepciones.dll
